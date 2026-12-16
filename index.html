@@ -4,86 +4,166 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dark Estúdio — pré-venda Fundador</title>
-<meta name="description" content="Programa para Windows que faz vídeos de canal dark narrado: narração em português, imagens com mascote, montagem 1080p, capas, títulos e envio programado ao YouTube. Pré-venda Fundador: 10 vagas.">
+<meta name="description" content="Programa para Windows que faz vídeos de canal dark narrado: roteiro, narração em português, imagens com o mesmo personagem, montagem 1080p, capas e envio programado ao YouTube. Pré-venda Fundador: 10 vagas.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://victor312.github.io/dark-estudio/">
-<meta property="og:title" content="Dark Estúdio — do roteiro ao vídeo agendado, no seu computador">
-<meta property="og:description" content="Narração, imagens com o mascote do canal, montagem, capas e envio programado ao YouTube. Pré-venda Fundador: mensal R$ 67 (1º mês R$ 10) ou vitalício R$ 297.">
+<meta property="og:title" content="Dark Estúdio — do tema ao vídeo agendado no YouTube, no seu PC">
+<meta property="og:description" content="Veja o programa fazendo um vídeo de 7 min do zero. Pré-venda Fundador: mensal R$ 67 (1º mês R$ 10) ou vitalício R$ 297, garantia de 7 dias.">
+<meta property="og:image" content="https://victor312.github.io/dark-estudio/img/exemplo_capa_a.jpg">
 <meta property="og:locale" content="pt_BR">
-<meta name="twitter:card" content="summary">
-<!-- 14/12/2026: pagamento pela Kiwify (2 botões) + reserva grátis pelo Formulário Google. Vídeo demo: entra no lugar do comentário VIDEO. -->
+<meta name="twitter:card" content="summary_large_image">
+<!-- v2 16/12/2026 (rascunho): estrutura dos concorrentes (venda/CONCORRENTES_PAGINAS_1612.md): hero+CTA, demo logo abaixo, exemplo real,
+     passos, para quem é/não é, prova medida, planos com selo e garantia no botão, prazo, custo das chaves, FAQ 10, CTA final. -->
 <style>
-  :root { --fundo:#0f1115; --cartao:#181b22; --texto:#e8e8ea; --suave:#a3a6ae; --destaque:#f2b33d; }
+  :root { --fundo:#0b0d12; --cartao:#151922; --linha:#232836; --texto:#e8e8ea; --suave:#a3a6ae; --destaque:#f2b33d; --verde:#4cc38a; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.55; }
-  main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
-  h1 { font-size:2.1rem; line-height:1.2; margin:0 0 12px; }
-  h2 { font-size:1.4rem; margin:48px 0 12px; }
-  p.sub { color:var(--suave); font-size:1.1rem; margin:0 0 28px; }
-  .video { aspect-ratio:16/9; background:#000; border-radius:12px; display:flex; align-items:center; justify-content:center; color:var(--suave); }
-  ol, ul { padding-left:22px; }
-  li { margin:6px 0; }
-  .precos { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:16px; }
-  .preco { background:var(--cartao); border-radius:12px; padding:24px; border:1px solid #262a33; }
-  .preco.forte { border-color:var(--destaque); }
-  .valor { font-size:2rem; font-weight:700; margin:8px 0; }
-  .valor small { font-size:1rem; color:var(--suave); font-weight:400; }
-  a.botao { display:inline-block; margin-top:14px; padding:12px 20px; border-radius:8px; background:var(--destaque); color:#111; font-weight:700; text-decoration:none; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.6; }
+  main { max-width:960px; margin:0 auto; padding:28px 20px 90px; }
+  a { color:var(--destaque); }
+  .topo { display:flex; justify-content:space-between; align-items:center; font-weight:700; letter-spacing:.3px; }
+  .topo span { color:var(--suave); font-weight:400; font-size:.95rem; }
+  .hero { text-align:center; padding:46px 0 22px; }
+  .selo { display:inline-block; background:#2a2210; color:var(--destaque); border:1px solid #5a4716; border-radius:99px; padding:4px 14px; font-size:.9rem; }
+  h1 { font-size:2.5rem; line-height:1.15; margin:16px auto 12px; max-width:820px; }
+  h1 em { font-style:normal; color:var(--destaque); }
+  h2 { font-size:1.6rem; margin:64px 0 14px; text-align:center; }
+  p.sub { color:var(--suave); font-size:1.15rem; margin:0 auto 26px; max-width:700px; }
+  .ctas { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  a.botao { display:inline-block; padding:14px 24px; border-radius:10px; background:var(--destaque); color:#111; font-weight:700; text-decoration:none; }
   a.botao.claro { background:transparent; color:var(--destaque); border:1px solid var(--destaque); }
-  .aviso { background:var(--cartao); border-left:4px solid var(--destaque); padding:14px 18px; border-radius:6px; color:var(--suave); }
-  footer { margin-top:56px; color:var(--suave); font-size:.9rem; }
+  .mini { color:var(--suave); font-size:.9rem; margin-top:10px; }
+  video, .video { width:100%; aspect-ratio:16/9; background:#000; border-radius:14px; border:1px solid var(--linha); display:block; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .cartao { background:var(--cartao); border:1px solid var(--linha); border-radius:14px; padding:20px; }
+  .cartao img { width:100%; border-radius:8px; display:block; }
+  .passos { counter-reset:p; }
+  .passos .cartao::before { counter-increment:p; content:counter(p); display:inline-flex; width:30px; height:30px; border-radius:50%; background:var(--destaque);
+                            color:#111; font-weight:700; align-items:center; justify-content:center; margin-bottom:8px; }
+  .passos b { display:block; margin-bottom:4px; }
+  .sim li::marker { content:"✓  "; color:var(--verde); }
+  .nao li::marker { content:"✗  "; color:#e5484d; }
+  .numeros { text-align:center; }
+  .numeros .n { font-size:2.1rem; font-weight:800; color:var(--destaque); }
+  .precos { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; margin-top:16px; }
+  .preco { background:var(--cartao); border-radius:14px; padding:26px; border:1px solid var(--linha); position:relative; }
+  .preco.forte { border:2px solid var(--destaque); }
+  .preco .tag { position:absolute; top:-13px; left:24px; background:var(--destaque); color:#111; font-weight:700; font-size:.8rem; padding:3px 10px; border-radius:99px; }
+  .valor { font-size:2.3rem; font-weight:800; margin:6px 0; }
+  .valor small { font-size:1rem; color:var(--suave); font-weight:400; }
+  .garantia { color:var(--verde); font-size:.9rem; margin-top:8px; }
+  .aviso { background:var(--cartao); border-left:4px solid var(--destaque); padding:14px 18px; border-radius:8px; color:var(--suave); }
+  details { background:var(--cartao); border:1px solid var(--linha); border-radius:10px; padding:12px 16px; margin:8px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  .final { text-align:center; margin-top:70px; }
+  footer { margin-top:56px; color:var(--suave); font-size:.9rem; text-align:center; }
+  @media (max-width:600px) { h1 { font-size:1.8rem; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>Dark Estúdio: do roteiro ao vídeo agendado, no seu computador</h1>
-  <p class="sub">Programa para Windows que faz vídeos de canal "dark" (narrado, sem aparecer): narração, imagens com o mascote do seu canal, montagem, capas, títulos e envio programado para o YouTube.</p>
+  <div class="topo">Dark Estúdio <span>para Windows 10/11</span></div>
 
-  <!-- VIDEO -->
-
-  <h2>O que ele faz por você</h2>
-  <ol>
-    <li>Narração com voz em português (usa a sua chave do Azure; a Microsoft dá 500 mil caracteres grátis por mês, cerca de 40 vídeos de 10 min).</li>
-    <li>Imagens de cada cena com o mesmo mascote do canal (usa a sua chave do Gemini).</li>
-    <li>Junta imagem e frase certas no tempo certo e monta o vídeo em 1080p.</li>
-    <li>Faz capas A/B, título, descrição com capítulos e tags.</li>
-    <li>Corta Shorts e monta o calendário da semana.</li>
-    <li>Sobe para o YouTube Studio como privado e programa na data — de madrugada, sem você abrir nada.</li>
-  </ol>
-
-  <h2>Para quem é</h2>
-  <ul>
-    <li>Quem quer ter um canal narrado e não tem tempo de editar vídeo por vídeo.</li>
-    <li>Quem já tem canal dark e quer produzir mais sem pagar editor.</li>
-  </ul>
-
-  <div class="aviso">Sem promessa de views nem de monetização: o programa produz e publica; o resultado do canal depende do tema, do roteiro e do YouTube. Você usa as suas próprias chaves (Gemini/Azure) e paga o uso delas direto a essas empresas.</div>
-
-  <h2>Pré-venda Fundador — 10 vagas</h2>
-  <p class="sub">Pagamento pela Kiwify (cartão, boleto ou Pix), com garantia de 7 dias. Ainda não quer pagar? <a href="https://docs.google.com/forms/d/1vRAvc-_wG9Pg-juHsoVkVA7B7GHWTQxcdXa7vA2i3Ck/viewform" style="color:var(--destaque)">Reserve a vaga sem custo</a> e receba novidades primeiro.</p>
-  <div class="precos">
-    <div class="preco">
-      <div>Mensal Fundador</div>
-      <div class="valor">R$ 67 <small>/mês</small></div>
-      <div><b>1º mês por R$ 10</b> (a entrega é em janeiro)</div>
-      <ul><li>Até 3 canais, 1 computador</li><li>Atualizações e suporte enquanto a assinatura estiver ativa</li><li>Cancela quando quiser</li></ul>
-      <a class="botao claro" href="https://pay.kiwify.com.br/LONCM7X">Assinar o mensal</a>
+  <section class="hero">
+    <span class="selo">Pré-venda Fundador · 10 vagas · entrega em janeiro</span>
+    <h1>Do tema ao vídeo <em>agendado no YouTube</em>, feito no seu computador</h1>
+    <p class="sub">Você escreve o tema. O programa faz o roteiro, narra em português, cria as imagens com o mesmo personagem em todas as cenas, monta em 1080p, faz as capas e programa no YouTube.</p>
+    <div class="ctas">
+      <a class="botao" href="#planos">Quero uma vaga Fundador</a>
+      <a class="botao claro" href="#demo">Ver o programa funcionando</a>
     </div>
-    <div class="preco forte">
-      <div>Vitalício Fundador</div>
-      <div class="valor">R$ 297 <small>uma vez</small></div>
-      <ul><li>Versão 1.x para sempre</li><li>12 meses de atualizações e suporte</li><li>Até 3 canais, 1 computador</li></ul>
-      <a class="botao" href="https://pay.kiwify.com.br/d9RjJZ5">Comprar o vitalício</a>
-    </div>
+    <div class="mini">Garantia de 7 dias · pagamento pela Kiwify (cartão, boleto ou Pix)</div>
+  </section>
+
+  <section id="demo">
+    <video controls preload="metadata" poster="img/demo_capa.jpg">
+      <source src="demo.mp4" type="video/mp4">
+    </video>
+    <p class="mini" style="text-align:center">Gravação real da tela: um vídeo de 7 minutos feito do zero, sem editar nada à mão.</p>
+  </section>
+
+  <h2>O que saiu desse teste</h2>
+  <div class="grade">
+    <div class="cartao"><img src="img/exemplo_capa_a.jpg" alt="Capa A gerada pelo programa"><div class="mini">Capa A</div></div>
+    <div class="cartao"><img src="img/exemplo_capa_b.jpg" alt="Capa B gerada pelo programa"><div class="mini">Capa B (para testar qual clica mais)</div></div>
+    <div class="cartao"><img src="img/exemplo_cena.jpg" alt="Cena do vídeo com o personagem do canal"><div class="mini">Uma das cenas, com o personagem do canal</div></div>
   </div>
 
-  <h2>Perguntas rápidas</h2>
-  <p><b>Quando recebo?</b> A entrega da versão Fundador começa em janeiro de 2027; quem entrar agora recebe primeiro.<br>
-  <b>Precisa de computador bom?</b> Windows 10 ou 11, Google Chrome e espaço em disco para os vídeos.<br>
-  <b>Quanto gasto com as chaves?</b> Medido nos nossos canais (dez/2026): um vídeo de 10 a 20 min usa de 150 a 200 imagens, cerca de US$ 6 a 8 (R$ 33 a 45) pagos ao Google; a narração costuma caber nos 500 mil caracteres grátis por mês do Azure. O programa mostra o custo estimado antes de gerar e avisa em português se faltar cota ou faturamento.<br>
-  <b>E se eu desistir?</b> Garantia de 7 dias pela Kiwify. No mensal, cancela quando quiser.</p>
+  <h2>Como funciona</h2>
+  <div class="grade passos">
+    <div class="cartao"><b>Configure o canal uma vez</b>Nome, voz e o personagem que vai aparecer em todas as cenas.</div>
+    <div class="cartao"><b>Digite o tema</b>O roteiro sai pronto e conferido, com fontes e capítulos.</div>
+    <div class="cartao"><b>Clique em Produzir</b>Narração, imagens de cada frase e montagem em 1080p, sem editor.</div>
+    <div class="cartao"><b>Capas, título e descrição</b>Duas capas para teste A/B, descrição com capítulos e tags.</div>
+    <div class="cartao"><b>Programado no YouTube</b>Sobe como privado e agenda a data, de madrugada, sem você abrir nada.</div>
+    <div class="cartao"><b>Shorts e semana</b>Corta os Shorts e monta o calendário da semana.</div>
+  </div>
 
-  <footer>Dark Estúdio — versão Fundador. Dúvidas: <a href="https://docs.google.com/forms/d/1vRAvc-_wG9Pg-juHsoVkVA7B7GHWTQxcdXa7vA2i3Ck/viewform" style="color:var(--destaque)">pelo formulário de reserva</a></footer>
+  <h2>Para quem é (e para quem não é)</h2>
+  <div class="grade">
+    <div class="cartao"><ul class="sim">
+      <li>Quem quer um canal narrado e não tem tempo de editar vídeo por vídeo.</li>
+      <li>Quem já tem canal dark e quer produzir mais sem pagar editor.</li>
+      <li>Quem prefere rodar no próprio PC, com as próprias chaves, sem limite de vídeos.</li>
+    </ul></div>
+    <div class="cartao"><ul class="nao">
+      <li>Quem procura "dinheiro garantido": o programa produz e publica; views dependem de tema, roteiro e capa.</li>
+      <li>Quem usa Mac (por enquanto só Windows).</li>
+      <li>Quem quer vídeo 100% sem revisar: você continua escolhendo o tema e aprovando o roteiro.</li>
+    </ul></div>
+  </div>
+
+  <h2>Feito por quem usa</h2>
+  <div class="grade numeros">
+    <div class="cartao"><div class="n">16</div>vídeos longos publicados no nosso canal de psicologia com o mesmo motor</div>
+    <div class="cartao"><div class="n">7 min</div>de vídeo no teste acima, do tema ao arquivo pronto</div>
+    <div class="cartao"><div class="n">1 clique</div>para produzir: narração, imagens, montagem, capas e kit de publicação</div>
+  </div>
+
+  <h2 id="planos">Pré-venda Fundador: 10 vagas</h2>
+  <p class="sub" style="text-align:center">Preço de fundador vale só nesta pré-venda (até 31/12/2026 ou até acabarem as vagas). Entrega em janeiro de 2027.</p>
+  <div class="precos">
+    <div class="preco">
+      <h3>Mensal Fundador</h3>
+      <div class="valor">R$ 10 <small>no 1º mês</small></div>
+      <div class="mini">depois R$ 67/mês · cancela quando quiser</div>
+      <ul><li>Até 3 canais, 1 computador</li><li>Atualizações e suporte enquanto a assinatura estiver ativa</li></ul>
+      <a class="botao claro" href="https://pay.kiwify.com.br/LONCM7X">Assinar por R$ 10</a>
+      <div class="garantia">✓ Garantia de 7 dias</div>
+    </div>
+    <div class="preco forte">
+      <span class="tag">Melhor custo</span>
+      <h3>Vitalício Fundador</h3>
+      <div class="valor">R$ 297 <small>uma vez</small></div>
+      <div class="mini">equivale a menos de 5 meses do mensal</div>
+      <ul><li>Versão 1.x para sempre</li><li>12 meses de atualizações e suporte</li><li>Até 3 canais, 1 computador</li></ul>
+      <a class="botao" href="https://pay.kiwify.com.br/d9RjJZ5">Garantir o vitalício</a>
+      <div class="garantia">✓ Garantia de 7 dias</div>
+    </div>
+  </div>
+  <p class="mini" style="text-align:center">Ainda não quer pagar? <a href="https://docs.google.com/forms/d/1vRAvc-_wG9Pg-juHsoVkVA7B7GHWTQxcdXa7vA2i3Ck/viewform">Reserve sua vaga sem custo</a> e receba as novidades primeiro.</p>
+
+  <h2>Quanto custa usar (sem surpresa)</h2>
+  <div class="aviso">Você usa as suas próprias chaves e paga o uso direto ao Google e à Microsoft. Medido nos nossos canais (dez/2026): um vídeo de 10 a 20 min usa de 150 a 200 imagens, cerca de US$ 6 a 8 (R$ 33 a 45) no Gemini, que exige faturamento ativo no Google para gerar imagens. A narração costuma caber nos 500 mil caracteres grátis por mês do Azure. O programa mostra o custo estimado antes de gerar.</div>
+
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Quando recebo?</summary>A entrega da versão Fundador começa em janeiro de 2027. Quem entrar agora recebe primeiro.</details>
+  <details><summary>Que computador preciso?</summary>Windows 10 ou 11, Google Chrome e espaço em disco para os vídeos (cerca de 1 GB por vídeo longo durante a produção).</details>
+  <details><summary>Preciso saber editar vídeo ou programar?</summary>Não. Você preenche o canal uma vez, digita o tema e clica em Produzir.</details>
+  <details><summary>Quanto gasto com as chaves?</summary>Veja o quadro acima: cerca de R$ 33 a 45 de imagens por vídeo de 10 a 20 min; narração geralmente grátis. O custo aparece antes de gerar.</details>
+  <details><summary>Isso monetiza?</summary>Não prometemos views nem monetização. O programa produz e publica; o resultado depende do tema, do roteiro, da capa e das regras do YouTube.</details>
+  <details><summary>Os vídeos correm risco de "conteúdo repetitivo"?</summary>O programa varia cenas, enquadramentos e estrutura, e você escolhe o tema e revisa o roteiro. Mesmo assim, siga as regras do YouTube sobre conteúdo inautêntico.</details>
+  <details><summary>Quantos canais e vídeos posso fazer?</summary>Até 3 canais por licença. Vídeos sem limite do nosso lado (o limite é o das suas chaves).</details>
+  <details><summary>Funciona no Mac?</summary>Por enquanto só Windows 10/11.</details>
+  <details><summary>E se eu desistir?</summary>Garantia de 7 dias pela Kiwify. No mensal, cancela quando quiser.</details>
+  <details><summary>Por que pagar agora se a entrega é em janeiro?</summary>Preço de fundador só na pré-venda, 1º mês por R$ 10 e garantia de 7 dias. Se preferir esperar, a reserva grátis avisa você primeiro.</details>
+
+  <section class="final">
+    <h2>Seu próximo vídeo pode sair sem você abrir um editor</h2>
+    <div class="ctas"><a class="botao" href="#planos">Quero uma vaga Fundador</a></div>
+    <div class="mini">10 vagas · garantia de 7 dias · entrega em janeiro</div>
+  </section>
+
+  <footer>Dark Estúdio — versão Fundador. Dúvidas: <a href="https://docs.google.com/forms/d/1vRAvc-_wG9Pg-juHsoVkVA7B7GHWTQxcdXa7vA2i3Ck/viewform">pelo formulário de reserva</a></footer>
 </main>
 </body>
 </html>
